@@ -47,6 +47,8 @@ function e(string $value): string { return htmlspecialchars($value, ENT_QUOTES, 
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Nour Moustafa — Oracle Database Specialist and ERP Systems professional. Databases, enterprise systems, software, AI and data.">
 <meta name="theme-color" content="#10091b">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
 <meta property="og:title" content="Nour Moustafa — Portfolio"><meta property="og:description" content="Turning complex ideas into working systems.">
 <title>Nour Moustafa | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,10 +57,10 @@ function e(string $value): string { return htmlspecialchars($value, ENT_QUOTES, 
 </head>
 <body>
 <canvas id="network-bg" aria-hidden="true"></canvas>
-<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">N.</span> NOUR MOUSTAFA</a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Let's talk ↗</a></nav></header>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">NM</span> NOUR MOUSTAFA</a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Let's talk ↗</a></nav></header>
 <main>
 <section class="hero section" id="home">
- <div class="portrait-wrap"><div class="portrait-glow"></div><div class="portrait-frame"><img src="https://raw.githubusercontent.com/NourMostafaaaa/NOUR-PORTOFLIO/main/wwwroot/images/nour-moustafa-profile.jpg" alt="Portrait of Nour Moustafa" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')"></div><div class="portrait-caption"><span class="caption-mark">N.</span> DATABASES · ERP · DIGITAL SYSTEMS</div><div class="hero-index">A LITTLE ABOUT WHAT I DO</div></div>
+ <div class="portrait-wrap"><div class="portrait-glow"></div><div class="portrait-frame"><img src="https://raw.githubusercontent.com/NourMostafaaaa/NOUR-PORTOFLIO/main/wwwroot/images/nour-moustafa-profile.jpg" alt="Portrait of Nour Moustafa" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')"></div><div class="portrait-caption"><span class="caption-mark">NM</span> DATABASES · ERP · DIGITAL SYSTEMS</div><div class="hero-index">A LITTLE ABOUT WHAT I DO</div></div>
  <div class="hero-copy"><div class="signature">Nour Moustafa<span>.</span></div><div class="eyebrow"><i></i> ORACLE DATABASE SPECIALIST &amp; ERP SYSTEMS</div><h1>I turn complex<br>ideas into <span class="circled-word">working systems</span><b>.</b></h1><p class="lead">I connect databases, business processes, software and data to create practical digital solutions.</p><div class="hero-actions"><a class="button primary" href="#projects">Explore my work ↗</a><a class="button ghost" href="#contact">Let's connect</a></div><div class="hero-meta"><span><b>01</b> Oracle &amp; ERP</span><span><b>02</b> AI &amp; Data</span><span><b>03</b> Software</span></div><div class="availability-pill"><i></i> Building smarter systems through technology</div></div>
  <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
 </section>
