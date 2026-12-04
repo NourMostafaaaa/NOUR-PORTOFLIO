@@ -54,6 +54,7 @@ function e(string $value): string { return htmlspecialchars($value, ENT_QUOTES, 
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<canvas id="network-bg" aria-hidden="true"></canvas>
 <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">N.</span> NOUR MOUSTAFA</a><nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Let's talk ↗</a></nav></header>
 <main>
 <section class="hero section" id="home">
