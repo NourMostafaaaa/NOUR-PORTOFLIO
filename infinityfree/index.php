@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 session_start();
-require_once __DIR__ . '/config.php';
+if (is_file(__DIR__ . '/config.php')) { require_once __DIR__ . '/config.php'; }
 
 $projects = [
  ['category'=>'ERP','tag'=>'ERP · BUSINESS AUTOMATION','name'=>'Zoho POS — T3M BYOUT','description'=>'Configured a point-of-sale setup for an Egyptian café, covering its catalogue, stock, taxes, payment methods and cashier workflows.','stack'=>'Zoho POS · Retail Operations'],
@@ -18,7 +18,7 @@ $projects = [
  ['category'=>'WEB','tag'=>'SOLUTION ARCHITECTURE · EVENTS','name'=>'Pharos University Innovation & Entrepreneurship Center','description'=>'Analyzed requirements and contributed to solution architecture, system workflows and technology planning.','stack'=>'Business analysis · Solution architecture']
 ];
 try {
-  $pdo = portfolio_db();
+  if (function_exists('portfolio_db')) $pdo = portfolio_db();
   $stmt = $pdo->query("SELECT category, tag, name, description, stack FROM projects WHERE is_published = 1 ORDER BY sort_order ASC, id DESC");
   $dbProjects = $stmt->fetchAll();
   if ($dbProjects) $projects = $dbProjects;
